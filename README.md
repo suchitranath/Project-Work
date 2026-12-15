@@ -1,54 +1,64 @@
-## Title of the Project
-Small description about the project like one below
-The integration of a chatbot within a hostel booking system, aimed at streamlining the reservation process for students and improving the overall user experience.
-
+## Enabling Transparent Price Discovery and Forecasting of Crop Arrivals Along with Management and Utilization of Price Stabilization Funds in Agri-Commodities
+An AI and Machine Learning-based system designed to forecast agricultural commodity arrivals, analyze market price trends, support transparent price discovery, and assist in the effective management and utilization of Price Stabilization Funds.
 ## About
-<!--Detailed Description about the project-->
-Tailored Chatbot for Hostel Booking System is a project designed to integrate a chatbot that leverages advanced natural language processing techniques to understand and respond to user queries to the hostel booking system. Traditional hostel booking processes are often time-consuming and involve manual searches and extensive communication with hostel staff. This project seeks to overcome these challenges by creating an easy-to-use chatbot interface that assists students in addressing inquiries.
+Enabling Transparent Price Discovery and Forecasting of Crop Arrivals Along with Management and Utilization of Price Stabilization Funds in Agri-Commodities is a project aimed at improving the transparency, efficiency, and stability of agricultural markets through data analytics and machine learning techniques.
+
+Agricultural markets often experience fluctuations in commodity prices due to variations in crop arrivals, seasonal demand, weather conditions, and market supply. These uncertainties make it difficult for farmers, traders, and policymakers to make informed decisions.
+
+This project addresses these challenges by analyzing historical agricultural market data and applying machine learning techniques to forecast crop arrivals and identify potential price trends. It also focuses on supporting the effective management and utilization of Price Stabilization Funds by providing data-driven insights into market conditions.
+
+The system aims to assist stakeholders in understanding market behavior, improving price discovery, anticipating supply fluctuations, and making informed decisions regarding agricultural commodity price stabilization.
 
 ## Features
-<!--List the features of the project as shown below-->
-- Implements advance neural network method.
-- A framework based application for deployment purpose.
-- High scalability.
-- Less time complexity.
-- A specific scope of Chatbot response model, using json data format.
+- Implements machine learning techniques for forecasting agricultural commodity arrivals and analyzing market trends.
+- Analyzes historical commodity prices, crop arrivals, and relevant market information.
+- Supports transparent price discovery through data-driven market analysis.
+- Identifies seasonal patterns and fluctuations in agricultural commodity prices.
+- Provides visual representations of historical trends and predicted crop arrivals.
+- Supports data-driven management and utilization of Price Stabilization Funds.
+- Helps stakeholders make informed decisions regarding agricultural supply and price stability.
+- Provides a scalable and data-driven framework for agricultural market analysis.
 
 ## Requirements
-<!--List the requirements of the project as shown below-->
-* Operating System: Requires a 64-bit OS (Windows 10 or Ubuntu) for compatibility with deep learning frameworks.
-* Development Environment: Python 3.6 or later is necessary for coding the sign language detection system.
-* Deep Learning Frameworks: TensorFlow for model training, MediaPipe for hand gesture recognition.
-* Image Processing Libraries: OpenCV is essential for efficient image processing and real-time hand gesture recognition.
-* Version Control: Implementation of Git for collaborative development and effective code management.
-* IDE: Use of VSCode as the Integrated Development Environment for coding, debugging, and version control integration.
-* Additional Dependencies: Includes scikit-learn, TensorFlow (versions 2.4.1), TensorFlow GPU, OpenCV, and Mediapipe for deep learning tasks.
+- Operating System: Windows 10/11 or Ubuntu 64-bit operating system.
+- Programming Language: Python 3.8 or later for data processing, analysis, and machine learning implementation.
+- Development Environment: Google Colab or Visual Studio Code for writing, executing, and debugging Python programs.
+- Data Processing Libraries: Pandas and NumPy for data cleaning, manipulation, preprocessing, and numerical operations.
+- Machine Learning Libraries: Scikit-learn for implementing, training, and evaluating machine learning models.
+- Data Visualization Libraries: Matplotlib and Seaborn for generating graphs, charts, and visual representations of agricultural market trends.
+- Dataset: Historical agricultural commodity price data, crop arrival records, and relevant market information in CSV format.
+- Version Control: Git and GitHub for source code management and project collaboration.
+- Additional Dependencies: Jupyter Notebook, SciPy, and other Python libraries required for statistical analysis and forecasting.
 
 ## System Architecture
-<!--Embed the system architecture diagram as shown below-->
-
-![Screenshot 2023-11-25 133637](https://github.com/<<yourusername>>/Hand-Gesture-Recognition-System/assets/75235455/a60c11f3-0a11-47fb-ac89-755d5f45c995)
+<img width="797" height="508" alt="image" src="https://github.com/user-attachments/assets/557065fe-00e6-450d-a032-2e32e2531550" />
 
 
 ## Output
+#### Output1 - Actual vs Predicted Prices
 
-<!--Embed the Output picture at respective places as shown below as shown below-->
-#### Output1 - Name of the output
+<img width="865" height="372" alt="image" src="https://github.com/user-attachments/assets/15e69c5b-ff93-4085-89cb-acaf49738599" />
 
-![Screenshot 2023-11-25 134037](https://github.com/<<yourusername>>/Hand-Gesture-Recognition-System/assets/75235455/8c2b6b5c-5ed2-4ec4-b18e-5b6625402c16)
 
-#### Output2 - Name of the output
-![Screenshot 2023-11-25 134253](https://github.com/<<yourusername>>/Hand-Gesture-Recognition-System/assets/75235455/5e05c981-05ca-4aaa-aea2-d918dcf25cb7)
+#### Output2 - Model Comparison
+<img width="836" height="298" alt="image" src="https://github.com/user-attachments/assets/fe5cb863-0461-426d-8fe7-feb01f12e875" />
 
-Detection Accuracy: 96.7%
-Note: These metrics can be customized based on your actual performance evaluations.
+### Output3 - Feature Ablation Analysis
+<img width="693" height="428" alt="image" src="https://github.com/user-attachments/assets/91cf7360-c184-4b9a-ac53-9958d401c06c" />
+
+### Output4 - Price Classification
+<img width="796" height="375" alt="image" src="https://github.com/user-attachments/assets/3adc33d2-c0a6-4ff3-881a-3d9426253e94" />
+
 
 
 ## Results and Impact
-<!--Give the results and impact as shown below-->
-The Sign Language Detection System enhances accessibility for individuals with hearing and speech impairments, providing a valuable tool for inclusive communication. The project's integration of computer vision and deep learning showcases its potential for intuitive and interactive human-computer interaction.
+The proposed system provides a data-driven approach to improving agricultural market transparency and forecasting crop arrivals. By analyzing historical commodity prices and arrival patterns, it helps identify market trends, anticipate supply fluctuations, and support informed decision-making.
 
-This project serves as a foundation for future developments in assistive technologies and contributes to creating a more inclusive and accessible digital environment.
+The integration of machine learning techniques enables more systematic forecasting and analysis of agricultural market conditions. Furthermore, the insights generated by the system can support policymakers and relevant stakeholders in understanding when and how Price Stabilization Funds may be utilized to address market instability.
+
+The project contributes towards improving agricultural price discovery, reducing uncertainty in market planning, and promoting more efficient utilization of stabilization resources.
+
+Overall, this project demonstrates the potential of Artificial Intelligence, Machine Learning, and Data Analytics in creating a more transparent, predictable, and sustainable agricultural market ecosystem.
 
 ## Articles published / References
 1. N. S. Gupta, S. K. Rout, S. Barik, R. R. Kalangi, and B. Swampa, “Enhancing Heart Disease Prediction Accuracy Through Hybrid Machine Learning Methods ”, EAI Endorsed Trans IoT, vol. 10, Mar. 2024.
